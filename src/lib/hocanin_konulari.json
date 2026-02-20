@@ -1,0 +1,1300 @@
+{
+  "Türkçe": {
+    "ders": "Türkçe",
+    "hoca": "AKER KARTAL",
+    "konular": [
+      {
+        "baslik": "SES BİLGİSİ - 1",
+        "sure": 26
+      },
+      {
+        "baslik": "SES BİLGİSİ - 2",
+        "sure": 17
+      },
+      {
+        "baslik": "SES BİLGİSİ - 3",
+        "sure": 35
+      },
+      {
+        "baslik": "SES BİLGİSİ - 4",
+        "sure": 12
+      },
+      {
+        "baslik": "SES BİLGİSİ - SÖZÜN ÖZÜ",
+        "sure": 12
+      },
+      {
+        "baslik": "SORU ÇÖZÜMÜ",
+        "sure": 8
+      },
+      {
+        "baslik": "YAZIM KURALLARI 2024 GÜNCELLEMESİ",
+        "sure": 8
+      },
+      {
+        "baslik": "YAZIM KURALLARI - 1",
+        "sure": 38
+      },
+      {
+        "baslik": "YAZIM KURALLARI - 2",
+        "sure": 12
+      },
+      {
+        "baslik": "YAZIM KURALLARI - 3",
+        "sure": 18
+      },
+      {
+        "baslik": "YAZIM KURALLARI - 4",
+        "sure": 24
+      },
+      {
+        "baslik": "YAZIM KURALLARI - SÖZÜN ÖZÜ",
+        "sure": 10
+      },
+      {
+        "baslik": "SORU ÇÖZÜMÜ",
+        "sure": 7
+      },
+      {
+        "baslik": "NOKTALAMA İŞARETLERİ - 1",
+        "sure": 36
+      },
+      {
+        "baslik": "NOKTALAMA İŞARETLERİ - 2",
+        "sure": 29
+      },
+      {
+        "baslik": "NOKTALAMA İŞARETLERİ - SÖZÜN ÖZÜ",
+        "sure": 11
+      },
+      {
+        "baslik": "SORU ÇÖZÜMÜ",
+        "sure": 11
+      },
+      {
+        "baslik": "YAPI - KÖK BİLGİSİ - 1",
+        "sure": 27
+      },
+      {
+        "baslik": "YAPI - KÖK BİLGİSİ - 2",
+        "sure": 24
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - EKLER - 1",
+        "sure": 34
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - EKLER - 2",
+        "sure": 39
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - EKLER - 3",
+        "sure": 24
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - YAPI BİLGİSİ",
+        "sure": 21
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - SÖZÜN ÖZÜ",
+        "sure": 7
+      },
+      {
+        "baslik": "SÖZCÜKTE YAPI - SORU ÇÖZÜMÜ",
+        "sure": 21
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 1 - İSİM TAMLAMALARI",
+        "sure": 32
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 1 - İSİM TAMLAMALARI - SORU ÇÖZÜMÜ",
+        "sure": 15
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 2 - SIFATLAR (ÖN ADLAR)",
+        "sure": 39
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 2 - SIFATLAR (ÖN ADLAR) - SORU ÇÖZÜMÜ",
+        "sure": 15
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 3 - ZAMİRLER (ADIL)",
+        "sure": 18
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - 3 - ZAMİRLER (ADIL) - SORU ÇÖZÜMÜ",
+        "sure": 11
+      },
+      {
+        "baslik": "ZARFLAR (BELİRTEÇ)",
+        "sure": 26
+      },
+      {
+        "baslik": "ZARFLAR (BELİRTEÇ) -SORU ÇÖZÜMÜ",
+        "sure": 14
+      },
+      {
+        "baslik": "EDAT - BAĞLAÇ",
+        "sure": 21
+      },
+      {
+        "baslik": "EDAT - BAĞLAÇ 2024 MEB GÜNCELLEMESİ",
+        "sure": 6
+      },
+      {
+        "baslik": "EDAT - BAĞLAÇ - SORU ÇÖZÜMÜ",
+        "sure": 13
+      },
+      {
+        "baslik": "SÖZCÜK TÜRLERİ - SÖZÜN ÖZÜ",
+        "sure": 9
+      },
+      {
+        "baslik": "FİİLLER VE EK FİİLLER",
+        "sure": 30
+      },
+      {
+        "baslik": "FİİLİMSİ",
+        "sure": 18
+      },
+      {
+        "baslik": "FİİLDE ÇATI",
+        "sure": 18
+      },
+      {
+        "baslik": "FİİL, FİİLİMSİ, EK FİİL, FİİLDE ÇATI - SORU ÇÖZÜMÜ",
+        "sure": 14
+      },
+      {
+        "baslik": "CÜMLE TÜRLERİ",
+        "sure": 17
+      },
+      {
+        "baslik": "CÜMLE TÜRLERİ - SORU ÇÖZÜMÜ",
+        "sure": 11
+      },
+      {
+        "baslik": "CÜMLENİN ÖĞELERİ",
+        "sure": 28
+      },
+      {
+        "baslik": "CÜMLENİN ÖĞELERİ - SORU ÇÖZÜMÜ",
+        "sure": 11
+      },
+      {
+        "baslik": "ANLATIM BOZUKLUĞU",
+        "sure": 13
+      },
+      {
+        "baslik": "ANLATIM BOZUKLUĞU - SORU ÇÖZÜMÜ",
+        "sure": 10
+      },
+      {
+        "baslik": "SÖZCÜKTE ANLAM - 1",
+        "sure": 27
+      },
+      {
+        "baslik": "SÖZCÜKTE ANLAM - 2",
+        "sure": 35
+      },
+      {
+        "baslik": "SÖZCÜKTE ANLAM - 3 - BOŞLUK DOLDURMA, ALTI ÇİZİLİ SÖZ TAKTİKLERİ",
+        "sure": 21
+      },
+      {
+        "baslik": "SÖZCÜKTE ANLAM - SORU ÇÖZÜMÜ",
+        "sure": 12
+      },
+      {
+        "baslik": "CÜMLEDE ANLAM",
+        "sure": 24
+      },
+      {
+        "baslik": "CÜMLEDE ANLAM - SORU ÇÖZÜMÜ",
+        "sure": 7
+      },
+      {
+        "baslik": "CÜMLEDE ANLAM - KESİN YARGI",
+        "sure": 12
+      },
+      {
+        "baslik": "CÜMLE OLUŞTURMA VE YENİ NESİL SORULAR",
+        "sure": 20
+      },
+      {
+        "baslik": "PARAGRAFTA ANLAM - ANLATIM BİÇİMLERİ",
+        "sure": 29
+      },
+      {
+        "baslik": "PARAGRAFTA ANLAM - PARAGRAFTA YER DEĞİŞTİRME",
+        "sure": 23
+      },
+      {
+        "baslik": "PARAGRAFTA ANLAM - AKIŞI BOZAN VE İKİYE AYIRMA - 1",
+        "sure": 19
+      },
+      {
+        "baslik": "PARAGRAFTA ANLAM - AKIŞI BOZAN VE İKİYE AYIRMA - 2",
+        "sure": 13
+      },
+      {
+        "baslik": "ANLATILMAK İSTENEN VE ASIL ANLATILAN",
+        "sure": 13
+      },
+      {
+        "baslik": "SÖZEL MANTIK İKİ BİLİNMEYENLER - 1",
+        "sure": 33
+      },
+      {
+        "baslik": "SÖZEL MANTIK İKİ BİLİNMEYENLER - 2",
+        "sure": 25
+      },
+      {
+        "baslik": "SÖZEL MANTIK İKİ BİLİNMEYENLER - 3",
+        "sure": 22
+      },
+      {
+        "baslik": "SÖZEL MANTIK İKİ BİLİNMEYENLER - 4",
+        "sure": 22
+      },
+      {
+        "baslik": "SÖZEL MANTIK ÜÇ BİLİNMEYENLER - 1",
+        "sure": 23
+      },
+      {
+        "baslik": "SÖZEL MANTIK ÜÇ BİLİNMEYENLER - 2",
+        "sure": 22
+      },
+      {
+        "baslik": "SÖZEL MANTIK ÜÇ BİLİNMEYENLER - 3",
+        "sure": 27
+      },
+      {
+        "baslik": "SÖZEL MANTIK ÜÇ BİLİNMEYENLER - 4",
+        "sure": 19
+      },
+      {
+        "baslik": "SÖZEL MANTIK KARMA SORU ÇÖZÜMÜ - 1",
+        "sure": 24
+      },
+      {
+        "baslik": "SÖZEL MANTIK KARMA SORU ÇÖZÜMÜ - 2",
+        "sure": 28
+      },
+      {
+        "baslik": "2023 SÖZEL MANTIK SORU ÇÖZÜMÜ - 3",
+        "sure": 14
+      }
+    ]
+  },
+  "Matematik": {
+    "ders": "Matematik",
+    "hoca": "İLYAS GÜNEŞ",
+    "konular": [
+      {
+        "baslik": "TEMEL İŞLEMLER - 1",
+        "sure": 49
+      },
+      {
+        "baslik": "TEMEL İŞLEMLER - 2",
+        "sure": 34
+      },
+      {
+        "baslik": "TEMEL KAVRAMLAR - 1",
+        "sure": 45
+      },
+      {
+        "baslik": "TEMEL KAVRAMLAR - 2",
+        "sure": 36
+      },
+      {
+        "baslik": "TEK VE ÇİFT SAYILAR - 1",
+        "sure": 57
+      },
+      {
+        "baslik": "ASAL SAYILAR",
+        "sure": 42
+      },
+      {
+        "baslik": "ARDIŞIK SAYILAR - 1",
+        "sure": 41
+      },
+      {
+        "baslik": "ARDIŞIK SAYILAR - 2",
+        "sure": 41
+      },
+      {
+        "baslik": "FAKTÖRİYEL - 1",
+        "sure": 31
+      },
+      {
+        "baslik": "FAKTÖRİYEL - 2",
+        "sure": 36
+      },
+      {
+        "baslik": "SAYI BASAMAKLARI - 1",
+        "sure": 44
+      },
+      {
+        "baslik": "SAYI BASAMAKLARI - 2",
+        "sure": 42
+      },
+      {
+        "baslik": "TABAN ARİTMETİĞİ",
+        "sure": 21
+      },
+      {
+        "baslik": "BÖLME",
+        "sure": 35
+      },
+      {
+        "baslik": "BÖLÜNEBİLME KURALLARI - 1",
+        "sure": 30
+      },
+      {
+        "baslik": "BÖLÜNEBİLME KURALLARI - 2",
+        "sure": 37
+      },
+      {
+        "baslik": "ASAL ÇARPANLAR",
+        "sure": 39
+      },
+      {
+        "baslik": "EBOB EKOK - 1",
+        "sure": 42
+      },
+      {
+        "baslik": "EBOB EKOK - 2",
+        "sure": 43
+      },
+      {
+        "baslik": "KPSS - AGS MATEMATİK KONU TEKRARI - 1",
+        "sure": 58
+      },
+      {
+        "baslik": "RASYONEL SAYILAR - 1",
+        "sure": 39
+      },
+      {
+        "baslik": "RASYONEL SAYILAR - 2",
+        "sure": 31
+      },
+      {
+        "baslik": "ONDALIKLI SAYILAR",
+        "sure": 41
+      },
+      {
+        "baslik": "BASİT EŞİTSİZLİKLER - 1",
+        "sure": 39
+      },
+      {
+        "baslik": "BASİT EŞİTSİZLİKLER - 2",
+        "sure": 46
+      },
+      {
+        "baslik": "MUTLAK DEĞER - 1",
+        "sure": 40
+      },
+      {
+        "baslik": "MUTLAK DEĞER - 2",
+        "sure": 45
+      },
+      {
+        "baslik": "MUTLAK DEĞER - 3",
+        "sure": 43
+      },
+      {
+        "baslik": "KPSS - AGS MATEMATİK KONU TEKRARI - 2",
+        "sure": 48
+      },
+      {
+        "baslik": "ÜSLÜ SAYILAR - 1",
+        "sure": 35
+      },
+      {
+        "baslik": "ÜSLÜ SAYILAR - 2",
+        "sure": 54
+      },
+      {
+        "baslik": "KÖKLÜ SAYILAR - 1",
+        "sure": 35
+      },
+      {
+        "baslik": "KÖKLÜ SAYILAR - 2",
+        "sure": 38
+      },
+      {
+        "baslik": "KÖKLÜ SAYILAR - 3",
+        "sure": 44
+      },
+      {
+        "baslik": "KPSS - AGS MATEMATİK KONU TEKRARI - 3",
+        "sure": 59
+      },
+      {
+        "baslik": "ÇARPANLARA AYIRMA - 1",
+        "sure": 46
+      },
+      {
+        "baslik": "ÇARPANLARA AYIRMA - 2",
+        "sure": 37
+      },
+      {
+        "baslik": "ÇARPANLARA AYIRMA - 3",
+        "sure": 39
+      },
+      {
+        "baslik": "I. DERECEDEN DENKLEMLER",
+        "sure": 51
+      },
+      {
+        "baslik": "ORAN - ORANTI - 1",
+        "sure": 34
+      },
+      {
+        "baslik": "ORAN - ORANTI - 2",
+        "sure": 53
+      },
+      {
+        "baslik": "ORAN - ORANTI - 3",
+        "sure": 61
+      },
+      {
+        "baslik": "KPSS - AGS MATEMATİK KONU TEKRARI - 4",
+        "sure": 83
+      },
+      {
+        "baslik": "SAYI - KESİR PROBLEMLERİ - 1",
+        "sure": 44
+      },
+      {
+        "baslik": "SAYI - KESİR PROBLEMLERİ - 2",
+        "sure": 47
+      },
+      {
+        "baslik": "SAYI - KESİR PROBLEMLERİ - 3",
+        "sure": 38
+      },
+      {
+        "baslik": "SAYI - KESİR PROBLEMLERİ - 4",
+        "sure": 33
+      },
+      {
+        "baslik": "SAYI - KESİR PROBLEMLERİ - 5",
+        "sure": 48
+      },
+      {
+        "baslik": "YAŞ PROBLEMLERİ - 1",
+        "sure": 30
+      },
+      {
+        "baslik": "YAŞ PROBLEMLERİ - 1",
+        "sure": 46
+      },
+      {
+        "baslik": "KARIŞIM PROBLEMLERİ",
+        "sure": 49
+      },
+      {
+        "baslik": "İŞÇİ - HAVUZ PROBLEMLERİ",
+        "sure": 40
+      },
+      {
+        "baslik": "KPSS - AGS MATEMATİK KONU TEKRARI - 5",
+        "sure": 124
+      },
+      {
+        "baslik": "YÜZDE - KAR - ZARAR PROBLEMLERİ - 1",
+        "sure": 37
+      },
+      {
+        "baslik": "YÜZDE - KAR - ZARAR PROBLEMLERİ - 2",
+        "sure": 50
+      },
+      {
+        "baslik": "YÜZDE - KAR - ZARAR PROBLEMLERİ - 3",
+        "sure": 43
+      },
+      {
+        "baslik": "HIZ PROBLEMLERİ - 1",
+        "sure": 45
+      },
+      {
+        "baslik": "HIZ PROBLEMLERİ - 2",
+        "sure": 65
+      },
+      {
+        "baslik": "GRAFİK PROBLEMLERİ - 1",
+        "sure": 51
+      },
+      {
+        "baslik": "GRAFİK PROBLEMLERİ - 2",
+        "sure": 45
+      },
+      {
+        "baslik": "KÜMELER - 1",
+        "sure": 34
+      },
+      {
+        "baslik": "KÜMELER - 2",
+        "sure": 46
+      },
+      {
+        "baslik": "KÜMELER - 3",
+        "sure": 45
+      },
+      {
+        "baslik": "İŞLEM",
+        "sure": 43
+      },
+      {
+        "baslik": "MODÜLER ARİTMETİK",
+        "sure": 47
+      },
+      {
+        "baslik": "PERMÜTASYON",
+        "sure": 50
+      },
+      {
+        "baslik": "KOMBİNASYON",
+        "sure": 43
+      },
+      {
+        "baslik": "OLASILIK - 1",
+        "sure": 42
+      },
+      {
+        "baslik": "OLASILIK - 2",
+        "sure": 38
+      },
+      {
+        "baslik": "FONKSİYONLAR - 1",
+        "sure": 47
+      },
+      {
+        "baslik": "FONKSİYONLAR - 2",
+        "sure": 40
+      },
+      {
+        "baslik": "SAYISAL MANTIK",
+        "sure": 63
+      },
+      {
+        "baslik": "GEOMETRİ GİRİŞ - DOĞRUDA AÇILAR",
+        "sure": 29
+      },
+      {
+        "baslik": "ÜÇGENLER - 1 - (ÜÇGENDE AÇILAR)",
+        "sure": 55
+      },
+      {
+        "baslik": "ÜÇGENLER - 2 - (İKİZKENAR - EŞKENAR - AÇIORTAY - KENARORTAY)",
+        "sure": 75
+      },
+      {
+        "baslik": "ÜÇGENLER - 3 - (ÜÇGENDE ALAN - ÜÇGENDE BENZERLİK)",
+        "sure": 40
+      },
+      {
+        "baslik": "ÜÇGENLER - 4 - (ÜÇGENDE BENZERLİK)",
+        "sure": 48
+      },
+      {
+        "baslik": "ÇOKGENLER VE DÖRTGENLER",
+        "sure": 51
+      },
+      {
+        "baslik": "ÇOKGENLER VE DÖRTGENLER - 2",
+        "sure": 44
+      },
+      {
+        "baslik": "ÇOKGENLER VE DÖRTGENLER - 3",
+        "sure": 35
+      },
+      {
+        "baslik": "ÇEMBER - DAİRE",
+        "sure": 44
+      },
+      {
+        "baslik": "KATI CİSİMLER - 1",
+        "sure": 33
+      },
+      {
+        "baslik": "KATI CİSİMLER - 2",
+        "sure": 32
+      }
+    ]
+  },
+  "Tarih": {
+    "ders": "Tarih",
+    "hoca": "AYDIN YÜCE",
+    "konular": [
+      {
+        "baslik": "İslamiyet Öncesi Türk Tarihi Siyasi Tarih - I",
+        "sure": 60
+      },
+      {
+        "baslik": "İslamiyet Öncesi Türk Tarihi Siyasi Tarih - II",
+        "sure": 64
+      },
+      {
+        "baslik": "İslamiyet Öncesi Türk Tarihi - (Kültür ve Uygarlık) - III",
+        "sure": 77
+      },
+      {
+        "baslik": "Türk - İslam Tarihi - (Siyasi Tarih) - I",
+        "sure": 83
+      },
+      {
+        "baslik": "Türk - İslam Tarihi Kültür ve Uygarlık - II",
+        "sure": 78
+      },
+      {
+        "baslik": "Türkiye Tarihi Siyasi Tarih - I",
+        "sure": 64
+      },
+      {
+        "baslik": "Türkiye Tarihi Kültür ve Uygarlık - II",
+        "sure": 37
+      },
+      {
+        "baslik": "Osmanlı Kültür ve Uygarlığı - I",
+        "sure": 73
+      },
+      {
+        "baslik": "Osmanlı Kültür ve Uygarlığı - II",
+        "sure": 54
+      },
+      {
+        "baslik": "Osmanlı Kültür ve Uygarlığı - III",
+        "sure": 75
+      },
+      {
+        "baslik": "Osmanlı Kültür ve Uygarlığı - IV",
+        "sure": 59
+      },
+      {
+        "baslik": "Osmanlı Kuruluş Dönemi",
+        "sure": 58
+      },
+      {
+        "baslik": "Osmanlı Yükselme Dönemi - I",
+        "sure": 62
+      },
+      {
+        "baslik": "Osmanlı Yükselme Dönemi - II",
+        "sure": 54
+      },
+      {
+        "baslik": "Osmanlı Duraklama Dönemi XVII Yüzyılda Osmanlı",
+        "sure": 66
+      },
+      {
+        "baslik": "Osmanlı Gerileme Dönemi XVIII Yüzyılda Osmanlı Siyasi Tarih - I",
+        "sure": 39
+      },
+      {
+        "baslik": "Osmanlı Gerileme Dönemi XVIII Yüzyılda Osmanlı Islahatlar - II",
+        "sure": 34
+      },
+      {
+        "baslik": "Osmanlı Dağılma Dönemi (XIX Yüzyılda Osmanlı Siyasi Tarih - I",
+        "sure": 72
+      },
+      {
+        "baslik": "Osmanlı Dağılma Dönemi XIX Yüzyılda Osmanlı Islahatlar - II",
+        "sure": 65
+      },
+      {
+        "baslik": "Osmanlı Dağılma Dönemi XIX. Yüzyılda Osmanlı Islahatlar - III",
+        "sure": 74
+      },
+      {
+        "baslik": "T.C İnkılap Tarihi (Atatürk'ün Hayatı)",
+        "sure": 54
+      },
+      {
+        "baslik": "Trablusgarp ve Balkan Savaşları",
+        "sure": 37
+      },
+      {
+        "baslik": "Dünya Savaşı ve Sonuçları - I",
+        "sure": 52
+      },
+      {
+        "baslik": "Dünya Savaşı ve Sonuçları - II",
+        "sure": 60
+      },
+      {
+        "baslik": "Dünya Savaşı ve Sonuçları - III",
+        "sure": 53
+      },
+      {
+        "baslik": "Kurtuluş Savaşı Hazırlık Dönemi - I",
+        "sure": 51
+      },
+      {
+        "baslik": "Kurtuluş Savaşı Hazırlık Dönemi - II",
+        "sure": 51
+      },
+      {
+        "baslik": "I. TBMM Dönemi",
+        "sure": 61
+      },
+      {
+        "baslik": "Kurtuluş Savaşı Cepheler Dönemi - I",
+        "sure": 51
+      },
+      {
+        "baslik": "Kurtuluş Savaşı Cepheler Dönemi - II",
+        "sure": 53
+      },
+      {
+        "baslik": "Lozan Barış Antlaşması",
+        "sure": 47
+      },
+      {
+        "baslik": "İç Politik Gelişmeler",
+        "sure": 58
+      },
+      {
+        "baslik": "Atatürk İlkeleri",
+        "sure": 29
+      },
+      {
+        "baslik": "Atatürk İnkılapları - I",
+        "sure": 49
+      },
+      {
+        "baslik": "Atatürk İnkılapları - II",
+        "sure": 68
+      },
+      {
+        "baslik": "Atatürk Dönemi Türk Dış Politikası",
+        "sure": 64
+      },
+      {
+        "baslik": "Çağdaş Türk ve Dünya Tarihi (İki Küresel Savaş Arasında Dünya)",
+        "sure": 62
+      },
+      {
+        "baslik": "II. Dünya Savaşı - I",
+        "sure": 44
+      },
+      {
+        "baslik": "II. Dünya Savaşı - II",
+        "sure": 37
+      },
+      {
+        "baslik": "Soğuk Savaş Dönemi - I",
+        "sure": 54
+      },
+      {
+        "baslik": "Soğuk Savaş Dönemi - II",
+        "sure": 68
+      },
+      {
+        "baslik": "Yumuşama (Detant) Dönemi ve Sonrası - I",
+        "sure": 64
+      },
+      {
+        "baslik": "Yumuşama Detant Dönemi ve Sonrası - II",
+        "sure": 65
+      },
+      {
+        "baslik": "Küreselleşen Dünya - I",
+        "sure": 79
+      },
+      {
+        "baslik": "Küreselleşen Dünya - II",
+        "sure": 35
+      }
+    ]
+  },
+  "Coğrafya": {
+    "ders": "Coğrafya",
+    "hoca": "ENGİN ERAYDIN",
+    "konular": [
+      {
+        "baslik": "COĞRAFİ KONUM - 1",
+        "sure": 38
+      },
+      {
+        "baslik": "COĞRAFİ KONUM - 2",
+        "sure": 38
+      },
+      {
+        "baslik": "COĞRAFİ KONUM - 3",
+        "sure": 35
+      },
+      {
+        "baslik": "COĞRAFİ KONUM - 4",
+        "sure": 25
+      },
+      {
+        "baslik": "COĞRAFİ KONUM - 5",
+        "sure": 31
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 1 (İÇ ve DIŞ KUVVET)",
+        "sure": 45
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 2 (JEOLOJİK ZAMANLAR)",
+        "sure": 51
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 3 (DAĞLAR 1)",
+        "sure": 35
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 4 (DAĞLAR 2)",
+        "sure": 30
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 5 (PLATOLAR)",
+        "sure": 29
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 6 (OVALAR)",
+        "sure": 28
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 7 (AKARSU ŞEKİLLERİ)",
+        "sure": 45
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 8 (RÜZGAR VE BUZULLAR)",
+        "sure": 26
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 9 (KARSTİK ŞEKİLLER)",
+        "sure": 37
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 10 (KIYI ŞEKİLLENMESİ)",
+        "sure": 28
+      },
+      {
+        "baslik": "TÜRKİYE'NİN YER ŞEKİLLERİ - 11 (GENEL ÖZELLİKLER)",
+        "sure": 22
+      },
+      {
+        "baslik": "TÜRKİYE İKLİMİ - 1 (SICAKLIK)",
+        "sure": 38
+      },
+      {
+        "baslik": "TÜRKİYE İKLİMİ - 2 (BASINÇ ve RÜZGAR)",
+        "sure": 53
+      },
+      {
+        "baslik": "TÜRKİYE İKLİMİ - 3 (NEMLİLİK ve YAĞIŞ)",
+        "sure": 37
+      },
+      {
+        "baslik": "TÜRKİYE İKLİMİ - 4 (MİKROKLİMALAR)",
+        "sure": 48
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -1 (AKARSULAR -1)",
+        "sure": 36
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -2 (AKARSULAR -2)",
+        "sure": 29
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -3 (GÖLLER)",
+        "sure": 48
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -4 (DENİZLER)",
+        "sure": 32
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI-5 (YERALTI SULARI)",
+        "sure": 30
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -6 (TOPRAKLAR -1)",
+        "sure": 33
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -7 (TOPRAKLAR -2)",
+        "sure": 22
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -8 (BİTKİ -1)",
+        "sure": 39
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -9 (BİTKİ -2)",
+        "sure": 28
+      },
+      {
+        "baslik": "TÜRKİYE'NİN SU, TOPRAK ve BİTKİ VARLIĞI -10 (BİTKİ -3)",
+        "sure": 30
+      },
+      {
+        "baslik": "TÜRKİYE'DE ÇEVRE ve DOĞAL AFETLER -1",
+        "sure": 36
+      },
+      {
+        "baslik": "TÜRKİYE'DE ÇEVRE ve DOĞAL AFETLER -2",
+        "sure": 34
+      },
+      {
+        "baslik": "TÜRKİYE'DE ÇEVRE ve DOĞAL AFETLER -3",
+        "sure": 45
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 1 (NÜFUS -1)",
+        "sure": 34
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 2 (NÜFUS -2)",
+        "sure": 37
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 3 (NÜFUS -3)",
+        "sure": 44
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 4 (NÜFUS -4)",
+        "sure": 31
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 5 (YERLEŞME -1)",
+        "sure": 37
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 6 (YERLEŞME -2)",
+        "sure": 43
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 7 (YERLEŞME -3)",
+        "sure": 41
+      },
+      {
+        "baslik": "TÜRKİYE'NİN BEŞERİ COĞRAFYASI - 8 (GÖÇLER)",
+        "sure": 38
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI -1- (EKONOMİ POLİTİKALARI)",
+        "sure": 30
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 2 (TARIM 1)",
+        "sure": 36
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 3 (TARIM 2)",
+        "sure": 44
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 4 (TARIM 3)",
+        "sure": 47
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 5 (TARIM 4)",
+        "sure": 46
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 6 (HAYVANCILIK)",
+        "sure": 50
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 7 (MADENLER 1)",
+        "sure": 55
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 8 (MADENLER 2)",
+        "sure": 26
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI -9 (ENERJİ KAYNAKLARI -1)",
+        "sure": 50
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI -10 (ENERJİ KAYNAKLARI 2)",
+        "sure": 37
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 11 (SANAYİ)",
+        "sure": 42
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 12 (SANAYİ ve TİCARET)",
+        "sure": 52
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 13 (ULAŞIM -1)",
+        "sure": 29
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 14 (ULAŞIM -2)",
+        "sure": 52
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 15 (TURİZM -1)",
+        "sure": 27
+      },
+      {
+        "baslik": "TÜRKİYE'NİN EKONOMİK COĞRAFYASI - 16 (TURİZM -2)",
+        "sure": 44
+      },
+      {
+        "baslik": "TÜRKİYE'DE BÖLGE KAVRAMI ve SİSTEMATİĞİ (JEOPOLİTİK BÖLGE 1)",
+        "sure": 46
+      },
+      {
+        "baslik": "TÜRKİYE'DE BÖLGE KAVRAMI ve SİSTEMATİĞİ (JEOPOLİTİK BÖLGE 2)",
+        "sure": 34
+      },
+      {
+        "baslik": "TÜRKİYE'DE BÖLGE KAVRAMI ve SİSTEMATİĞİ (PLAN BÖLGELER)",
+        "sure": 31
+      }
+    ]
+  },
+  "Vatandaşlık": {
+    "ders": "Vatandaşlık",
+    "hoca": "YASİN YILDIZ",
+    "konular": [
+      {
+        "baslik": "Temel Hukuk Giriş 1. Bölüm",
+        "sure": 22
+      },
+      {
+        "baslik": "Temel Hukuk Giriş 2. Bölüm",
+        "sure": 27
+      },
+      {
+        "baslik": "Temel Hukuk Giriş 3. Bölüm",
+        "sure": 25
+      },
+      {
+        "baslik": "Temel Hukuk Giriş 4. Bölüm",
+        "sure": 22
+      },
+      {
+        "baslik": "Temel Hukuk Giriş - Bilgi Kartı",
+        "sure": 15
+      },
+      {
+        "baslik": "Temel Hukuk Giriş - Soru Kartı",
+        "sure": 11
+      },
+      {
+        "baslik": "Temel Hukuk 1. Bölüm",
+        "sure": 37
+      },
+      {
+        "baslik": "Temel Hukuk 2. Bölüm",
+        "sure": 21
+      },
+      {
+        "baslik": "Temel Hukuk 3. Bölüm",
+        "sure": 30
+      },
+      {
+        "baslik": "Temel Hukuk 4. Bölüm",
+        "sure": 29
+      },
+      {
+        "baslik": "Temel Hukuk 5. Bölüm",
+        "sure": 27
+      },
+      {
+        "baslik": "Temel Hukuk 6. Bölüm",
+        "sure": 30
+      },
+      {
+        "baslik": "Temel Hukuk 7. Bölüm",
+        "sure": 21
+      },
+      {
+        "baslik": "Temel Hukuk 8. Bölüm",
+        "sure": 35
+      },
+      {
+        "baslik": "Temel Hukuk - Bilgi Kartı",
+        "sure": 17
+      },
+      {
+        "baslik": "Temel Hukuk - Soru Kartı",
+        "sure": 10
+      },
+      {
+        "baslik": "Anayasaya Giriş 1. Bölüm",
+        "sure": 33
+      },
+      {
+        "baslik": "Anayasaya Giriş 2. Bölüm",
+        "sure": 31
+      },
+      {
+        "baslik": "Anayasaya Giriş 3. Bölüm",
+        "sure": 36
+      },
+      {
+        "baslik": "Anayasaya Giriş - Bilgi Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Anayasaya Giriş - Soru Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler 1. Bölüm",
+        "sure": 27
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler 2. Bölüm",
+        "sure": 35
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler 3. Bölüm",
+        "sure": 26
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler 4. Bölüm",
+        "sure": 21
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler - Bilgi Kartı",
+        "sure": 6
+      },
+      {
+        "baslik": "Temel Haklar ve Ödevler - Soru Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Yasama 1. Bölüm",
+        "sure": 23
+      },
+      {
+        "baslik": "Yasama 2. Bölüm",
+        "sure": 28
+      },
+      {
+        "baslik": "Yasama 3. Bölüm",
+        "sure": 18
+      },
+      {
+        "baslik": "Yasama 4. Bölüm",
+        "sure": 28
+      },
+      {
+        "baslik": "Yasama 5. Bölüm",
+        "sure": 15
+      },
+      {
+        "baslik": "Yasama - Bilgi Kartı",
+        "sure": 11
+      },
+      {
+        "baslik": "Yasama - Soru Kartı",
+        "sure": 7
+      },
+      {
+        "baslik": "Yürütme 1. Bölüm",
+        "sure": 26
+      },
+      {
+        "baslik": "Yürütme 2. Bölüm",
+        "sure": 24
+      },
+      {
+        "baslik": "Yürütme 3. Bölüm",
+        "sure": 18
+      },
+      {
+        "baslik": "Yürütme - Bilgi Kartı",
+        "sure": 7
+      },
+      {
+        "baslik": "Yürütme - Soru Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Yargı 1. Bölüm",
+        "sure": 26
+      },
+      {
+        "baslik": "Yargı 2. Bölüm",
+        "sure": 17
+      },
+      {
+        "baslik": "Yargı 3. Bölüm",
+        "sure": 21
+      },
+      {
+        "baslik": "Yargı - Bilgi Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Yargı - Soru Kartı",
+        "sure": 6
+      },
+      {
+        "baslik": "İnsan Hakları Hukuku 1. Bölüm",
+        "sure": 28
+      },
+      {
+        "baslik": "İnsan Hakları Hukuku 2. Bölüm",
+        "sure": 23
+      },
+      {
+        "baslik": "İnsan Hakları Hukuku 3. Bölüm",
+        "sure": 11
+      },
+      {
+        "baslik": "İnsan Hakları Hukuku - Bilgi Kartı",
+        "sure": 11
+      },
+      {
+        "baslik": "İnsan Hakları Hukuku - Soru Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "İdare Hukuku 1. Bölüm",
+        "sure": 22
+      },
+      {
+        "baslik": "İdareHukuku 2. Bölüm",
+        "sure": 18
+      },
+      {
+        "baslik": "İdare Hukuku 3. Bölüm",
+        "sure": 23
+      },
+      {
+        "baslik": "İdare Hukuku - Bilgi Kartı",
+        "sure": 13
+      },
+      {
+        "baslik": "İdare Hukuku - Soru Kartı",
+        "sure": 7
+      },
+      {
+        "baslik": "Kamu Görevlileri 1. Bölüm",
+        "sure": 35
+      },
+      {
+        "baslik": "Kamu Görevlileri 2. Bölüm",
+        "sure": 8
+      },
+      {
+        "baslik": "Kamu Görevlileri - Bilgi Kartı",
+        "sure": 8
+      },
+      {
+        "baslik": "Kamu Görevlileri - Soru Kartı",
+        "sure": 6
+      }
+    ]
+  }
+}

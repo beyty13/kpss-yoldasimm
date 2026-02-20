@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Midnight (Default) */
+  --color-bg-rgb: 15, 15, 26;
+  --color-surface-rgb: 26, 26, 46;
+  --color-card-rgb: 22, 33, 62;
+  --color-border-rgb: 15, 52, 96;
+  --color-primary-rgb: 108, 99, 255;
+  --color-accent-rgb: 255, 101, 132;
+  --color-success-rgb: 67, 217, 173;
+  --color-text-rgb: 232, 232, 240;
+  --color-text-muted-rgb: 136, 136, 170;
+  --color-map-fill: #334155;
+  --color-map-stroke: #1e293b;
+  --glass-bg: rgba(22, 33, 62, 0.85);
+}
+
+[data-theme="soft"] {
+  --color-bg-rgb: 248, 250, 252;
+  --color-surface-rgb: 255, 255, 255;
+  --color-card-rgb: 241, 245, 249;
+  --color-border-rgb: 226, 232, 240;
+  --color-primary-rgb: 99, 102, 241;
+  --color-accent-rgb: 236, 72, 153;
+  --color-success-rgb: 16, 185, 129;
+  --color-text-rgb: 30, 41, 59;
+  --color-text-muted-rgb: 100, 116, 139;
+  --color-map-fill: #e2e8f0;
+  --color-map-stroke: #cbd5e1;
+  --glass-bg: rgba(255, 255, 255, 0.85);
+}
+
+[data-theme="nature"] {
+  --color-bg-rgb: 252, 251, 247;
+  --color-surface-rgb: 255, 255, 255;
+  --color-card-rgb: 243, 244, 237;
+  --color-border-rgb: 209, 213, 219;
+  --color-primary-rgb: 5, 150, 105;
+  --color-accent-rgb: 139, 92, 246;
+  --color-success-rgb: 16, 185, 129;
+  --color-text-rgb: 45, 52, 54;
+  --color-text-muted-rgb: 99, 110, 114;
+  --color-map-fill: #f3f4ed;
+  --color-map-stroke: #d1d5db;
+  --glass-bg: rgba(255, 255, 255, 0.88);
+}
+
+[data-theme="slate"] {
+  --color-bg-rgb: 15, 23, 42;
+  --color-surface-rgb: 30, 41, 59;
+  --color-card-rgb: 51, 65, 85;
+  --color-border-rgb: 15, 23, 42;
+  --color-primary-rgb: 245, 158, 11;
+  --color-accent-rgb: 56, 189, 248;
+  --color-success-rgb: 45, 212, 191;
+  --color-text-rgb: 248, 250, 252;
+  --color-text-muted-rgb: 148, 163, 184;
+  --color-map-fill: #334155;
+  --color-map-stroke: #0f172a;
+  --glass-bg: rgba(30, 41, 59, 0.88);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: rgb(var(--color-bg-rgb));
+    color: rgb(var(--color-text-rgb));
+    @apply font-sans;
+    overscroll-behavior: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: rgb(var(--color-border-rgb));
+    @apply rounded-full;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-card rounded-2xl border border-border/50 shadow-sm transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/80 text-white font-semibold py-3 px-6 rounded-xl transition-all duration-200 active:scale-95 shadow-lg shadow-primary/20;
+  }
+
+  .btn-ghost {
+    @apply bg-surface hover:bg-border/30 text-text-muted hover:text-text font-medium py-2 px-4 rounded-xl transition-all duration-200 border border-border/50;
+  }
+
+  .input-field {
+    @apply bg-surface border border-border/50 text-text placeholder-text-muted/50 rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/30 transition-all duration-200;
+  }
+
+  .tab-active {
+    @apply bg-primary text-white shadow-lg shadow-primary/20;
+  }
+
+  .tab-inactive {
+    @apply bg-surface text-text-muted hover:text-text hover:bg-border/30;
+  }
+
+  .stat-badge {
+    @apply flex flex-col items-center justify-center p-4 rounded-2xl border border-border/50;
+  }
+
+  .progress-bar {
+    @apply h-2 rounded-full bg-surface overflow-hidden;
+  }
+
+  .progress-fill {
+    @apply h-full rounded-full transition-all duration-1000 ease-out bg-primary;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, rgb(var(--color-primary-rgb)), rgb(var(--color-accent-rgb)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+}
+
+.map-fill {
+  fill: var(--color-map-fill);
+  transition: fill 0.5s ease;
+}
+
+.map-stroke {
+  stroke: var(--color-map-stroke);
+  transition: stroke 0.5s ease;
+}
